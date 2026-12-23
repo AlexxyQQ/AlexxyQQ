@@ -19,7 +19,7 @@
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" width="50%" valign="top">
+    <td align="center" width="33.3%" valign="top">
       <a href="https://github.com/AlexxyQQ/saddle">
         <img src="https://raw.githubusercontent.com/AlexxyQQ/saddle/main/assets/images/logo.png" width="64" height="64" alt="Saddle" />
         <br />
@@ -31,7 +31,7 @@
       <img src="https://img.shields.io/badge/BLE-0082FC?style=flat-square&logo=bluetooth&logoColor=white" alt="BLE" />
       <img src="https://img.shields.io/badge/Android%20%26%20iOS-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android & iOS" />
     </td>
-    <td align="center" width="50%" valign="top">
+    <td align="center" width="33.3%" valign="top">
       <a href="https://github.com/AlexxyQQ/u-fit">
         <img src="https://raw.githubusercontent.com/AlexxyQQ/u-fit/main/assets/images/logo.png" width="64" height="64" alt="U-Fit" />
         <br />
@@ -42,6 +42,18 @@
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
       <img src="https://img.shields.io/badge/BLE-0082FC?style=flat-square&logo=bluetooth&logoColor=white" alt="BLE" />
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+    </td>
+    <td align="center" width="33.3%" valign="top">
+      <a href="https://github.com/AlexxyQQ/figma-generator">
+        <img src="https://raw.githubusercontent.com/AlexxyQQ/figma-generator/main/apps/web/src/assets/icon.svg" width="64" height="64" alt="Design System Generator" />
+        <br />
+        <h3>Design System Generator</h3>
+      </a>
+      <sub>Pick a style, customize it with a live preview, and build it in Figma with a plugin. Open source, in beta.</sub>
+      <br /><br />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
     </td>
   </tr>
 </table>
@@ -89,7 +101,7 @@
 <h2 align="center">Tech Stack</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,py,js,java,firebase,git,githubactions,vscode,ai,ps&perline=7" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,swift,ts,js,react,py,java,firebase,git,githubactions,vscode,figma,ai,ps&perline=8" alt="Tech Stack" />
 </div>
 
 ---
